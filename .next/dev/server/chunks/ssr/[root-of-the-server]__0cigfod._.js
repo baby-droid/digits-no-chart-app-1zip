@@ -31,7 +31,7 @@ function buildFaviconUri() {
             return `/logo.${ext}`;
         }
     }
-    const appName = ("TURBOPACK compile-time value", "ahmedsyntrader1") ?? 'Deriv App';
+    const appName = ("TURBOPACK compile-time value", "AHMED SYN TRADER") ?? 'Deriv App';
     const letter = appName.trim().charAt(0).toUpperCase() || 'A';
     // The App Builder patches globals.css with the user's chosen brand colour as
     // space-separated RGB channels (Tailwind format), e.g. "255 174 38".
@@ -727,7 +727,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$custom$2f$logo
 function generateMetadata() {
     const faviconUri = (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$build$2d$favicon$2d$uri$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["buildFaviconUri"])();
     return {
-        title: ("TURBOPACK compile-time value", "ahmedsyntrader1") || 'Deriv Digits Trading App',
+        title: ("TURBOPACK compile-time value", "AHMED SYN TRADER") || 'Deriv Digits Trading App',
         description: 'A white-label trading application powered by Deriv',
         ...faviconUri ? {
             icons: {

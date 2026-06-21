@@ -1,3 +1,6 @@
 {
-  "/page": "app/page.js"
+  "/bot-builder/page": "app/bot-builder/page.js",
+  "/page": "app/page.js",
+  "/trading-bots/page": "app/trading-bots/page.js",
+  "/wide-eye-view/page": "app/wide-eye-view/page.js"
 }

@@ -1375,7 +1375,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$packages$2f$core$2f$src$2f$a
 function getAuthConfig() {
     const config = {
         clientId: ("TURBOPACK compile-time value", "33lzdmRjVw9TsdDLyf3we") ?? '',
-        redirectUri: ("TURBOPACK compile-time value", "https://ahmed-ahmedsyntrader-s-projects.vercel.app") ?? (("TURBOPACK compile-time falsy", 0) ? "TURBOPACK unreachable" : '')
+        redirectUri: ("TURBOPACK compile-time value", "https://5e98120e-cd3e-4661-8dd4-99da139089d1-00-11mmulbgx6omg.kirk.replit.dev") ?? (("TURBOPACK compile-time falsy", 0) ? "TURBOPACK unreachable" : '')
     };
     // Convert comma-separated scopes to space-separated (OAuth spec)
     const scopesEnv = ("TURBOPACK compile-time value", "trade") ?? '';
