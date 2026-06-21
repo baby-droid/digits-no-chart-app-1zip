@@ -206,8 +206,9 @@ __turbopack_context__.s([
 ]);
 function getEnv() {
     if (typeof globalThis !== 'undefined' && typeof process !== 'undefined') {
-        const env = process.env.NEXT_PUBLIC_DERIV_ENV;
-        if (env === 'preview') return 'preview';
+        const env = ("TURBOPACK compile-time value", "production");
+        if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+        ;
     }
     return 'production';
 }
@@ -1373,16 +1374,16 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$packages$2f$core$2f$src$2f$a
 ;
 function getAuthConfig() {
     const config = {
-        clientId: process.env.NEXT_PUBLIC_DERIV_APP_ID ?? '',
-        redirectUri: process.env.NEXT_PUBLIC_DERIV_REDIRECT_URI ?? (("TURBOPACK compile-time falsy", 0) ? "TURBOPACK unreachable" : '')
+        clientId: ("TURBOPACK compile-time value", "33lzdmRjVw9TsdDLyf3we") ?? '',
+        redirectUri: ("TURBOPACK compile-time value", "https://ahmed-ahmedsyntrader-s-projects.vercel.app") ?? (("TURBOPACK compile-time falsy", 0) ? "TURBOPACK unreachable" : '')
     };
     // Convert comma-separated scopes to space-separated (OAuth spec)
-    const scopesEnv = process.env.NEXT_PUBLIC_DERIV_OAUTH_SCOPES ?? '';
-    if (scopesEnv) {
+    const scopesEnv = ("TURBOPACK compile-time value", "trade") ?? '';
+    if ("TURBOPACK compile-time truthy", 1) {
         config.scopes = scopesEnv.split(',').map((s)=>s.trim()).join(' ');
     }
-    const referralLink = process.env.NEXT_PUBLIC_DERIV_REFERRAL_LINK ?? '';
-    if (referralLink) {
+    const referralLink = ("TURBOPACK compile-time value", "https://deriv.partners/rx?sidi=F1A9AB8D-CA1F-415F-BA96-CCF934966B5A&utm_campaign=dynamicworks&utm_medium=affiliate&utm_source=CU304029") ?? '';
+    if ("TURBOPACK compile-time truthy", 1) {
         const referral = (0, __TURBOPACK__imported__module__$5b$project$5d2f$packages$2f$core$2f$src$2f$auth$2f$referral$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["parseReferralLink"])(referralLink);
         if (referral) {
             config.affiliateToken = referral.affiliateToken;
@@ -1811,9 +1812,8 @@ function EnvCheck() {
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$2$2e$6_react$2d$dom$40$18$2e$3$2e$1_react$40$18$2e$3$2e$1_$5f$react$40$18$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
         if (process.env.NEXT_PUBLIC_PREVIEW_MODE === 'true') return;
         if (window.location.pathname.includes('/preview')) return;
-        if (!process.env.NEXT_PUBLIC_DERIV_APP_ID || !process.env.NEXT_PUBLIC_DERIV_REDIRECT_URI) {
-            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$sonner$40$1$2e$7$2e$4_react$2d$dom$40$18$2e$3$2e$1_react$40$18$2e$3$2e$1_$5f$react$40$18$2e$3$2e$1$2f$node_modules$2f$sonner$2f$dist$2f$index$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["toast"].warning('Waiting for environment variables to be set…');
-        }
+        if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+        ;
     }, []);
     return null;
 }
