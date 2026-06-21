@@ -1,6 +1,9 @@
 {
+  "/analysis/page": "app/analysis/page.js",
+  "/auto-trade/page": "app/auto-trade/page.js",
   "/bot-builder/page": "app/bot-builder/page.js",
   "/page": "app/page.js",
+  "/speed-lab/page": "app/speed-lab/page.js",
   "/trading-bots/page": "app/trading-bots/page.js",
   "/wide-eye-view/page": "app/wide-eye-view/page.js"
 }
